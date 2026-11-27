@@ -14,7 +14,7 @@ def msg_menu_principal():
     print("##########################################################")
     print("<<<<<<<<<<<<<<<<<<<< MENU PRINCIPAL >>>>>>>>>>>>>>>>>>>>>>")
     print("##########################################################\n")
-    print("##### SAIR - 0 | CALCULADORA - 1 | CALCULA FRETE - 2 | COTA-FRETE - 3 #####\n")
+    print("##### SAIR - 0 | CALCULADORA - 1 | CALCULA FRETE - 2 #####\n")
 
 def msg_calc_ini():
     print("##############################")
@@ -32,8 +32,8 @@ def msg_ct_aeroporto():
     print("#########################################################################################################\n")
     print("SAIR - 0 | CONGONHAS/SP - 1 | GUARULHOS/SP - 2 | CAMPO DE MARTE/SP - 3 | PINTO MARTINS/CE - 4 | EDUARDO GOMES/AM - 5 \n")
 
-def msg_recebe_embalagem():
-    print("################################################################################")
-    print("<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< TIPOS DE EMBALAGENS >>>>>>>>>>>>>>>>>>>>>>>>>>>>>")
-    print('#################################################################################')
-    print('---------- SAIR - 0 | EMBAL. CAIXA PAPELÃO - 1 | EMBAL. CONTAINER - 2------------')
+def msg_ct_embalagem():
+    print("#########################################")
+    print("<<<< ESCOLHA UM TIPO DE EMBALAGEM >>>>>>>")
+    print("#######################################\n")
+    print("SAIR - 0 | PAPELÃO - 1 | CONTAINER - 2 \n")
